@@ -1,0 +1,11 @@
+APP_NAME = "VEDU AI"
+
+VERSION = "1.0.0"
+
+AUTHOR = "Harsh Kataria"
+
+THEME = "Dark"
+
+DEFAULT_PERSONALITY = "Friendly"
+
+MAX_CHAT_HISTORY = 100
