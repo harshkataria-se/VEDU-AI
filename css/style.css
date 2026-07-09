@@ -1,0 +1,33 @@
+body{
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.stApp{
+    background:#0B1120;
+}
+
+h1,h2,h3,h4{
+    color:white;
+}
+
+p{
+    color:#d1d5db;
+}
+
+section[data-testid="stSidebar"]{
+    background:#111827;
+}
+
+.stButton>button{
+    width:100%;
+    border-radius:15px;
+    background:#8B5CF6;
+    color:white;
+    border:none;
+    transition:0.3s;
+}
+
+.stButton>button:hover{
+    background:#7C3AED;
+    transform:scale(1.02);
+}
