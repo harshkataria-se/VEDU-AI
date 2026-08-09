@@ -53,7 +53,7 @@ with st.sidebar:
 
     st.metric(
         "AI",
-        "Rule Based"
+        "✨ Gemini 2.5 Flash"
     )
     st.divider()
 
@@ -156,7 +156,10 @@ if prompt:
 
             time.sleep(1.2)
 
-            reply = get_response(prompt)
+            reply = get_response(
+            prompt,
+            st.session_state.messages
+            )
 
             placeholder = st.empty()
 
